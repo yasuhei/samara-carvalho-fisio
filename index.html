@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samara Carvalho - Fisioterapeuta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for the palette */
+        :root {
+            --grey-light: #E5E5E5;
+            --teal-dark: #1F8C8B;
+            --aqua-light: #6FC0C1;
+            --pink-light: #F7AEB1;
+        }
+
+        body {
+            background-color: var(--grey-light);
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--teal-dark);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--aqua-light);
+            transform: scale(1.05);
+        }
+
+        .hero-text {
+            color: var(--teal-dark);
+        }
+
+        .section-bg {
+            background-color: white;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h3 {
+            color: var(--teal-dark);
+            margin-bottom: 10px;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        .service-card p {
+            flex-grow: 1;
+        }
+
+        .service-img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Ensure header responsiveness */
+        header .nav-links.hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            .service-card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body class="pb-8">
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4 px-6 fixed top-0 w-full z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold hero-text">Samara Carvalho</h1>
+            <!-- Desktop nav -->
+            <nav class="hidden md:flex space-x-4 nav-links">
+                <a href="#about" class="hero-text hover:text-teal-800 transition">Sobre</a>
+                <a href="#services" class="hero-text hover:text-teal-800 transition">Serviços</a>
+                <a href="#contact" class="hero-text hover:text-teal-800 transition">Contato</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/5519991417668?text=Olá, gostaria de agendar uma consulta."
+                    class="btn-whatsapp hidden md:inline-block" target="_blank">Agendar Consulta</a>
+                <!-- Mobile menu button -->
+                <button id="menu-btn" onclick="toggleMenu()" class="md:hidden hero-text text-2xl">☰</button>
+            </div>
+            <!-- Mobile nav -->
+            <nav id="mobile-menu"
+                class="nav-links md:hidden hidden absolute top-full right-6 left-6 bg-white shadow-md py-2 rounded-lg">
+                <a href="#about" class="block px-4 py-2 hero-text hover:bg-gray-100 transition">Sobre</a>
+                <a href="#services" class="block px-4 py-2 hero-text hover:bg-gray-100 transition">Serviços</a>
+                <a href="#contact" class="block px-4 py-2 hero-text hover:bg-gray-100 transition">Contato</a>
+                <a href="https://wa.me/5519991417668?text=Olá, gostaria de agendar uma consulta."
+                    class="btn-whatsapp mx-4 my-2 block" target="_blank">Agendar Consulta</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-12 text-center relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 fade-in">
+                    <h2 class="text-3xl md:text-5xl font-bold hero-text mb-4">Bem-vindo à Clínica de Drª. Samara
+                        Carvalho</h2>
+                    <p class="text-lg mb-6 text-gray-700">Especializada em fisioterapia para o seu bem-estar e
+                        recuperação. Cuide do seu corpo com técnicas avançadas e personalizadas.</p>
+                    <a href="https://wa.me/5519991417668?text=Olá, gostaria de agendar uma consulta."
+                        class="btn-whatsapp" target="_blank">Entre em Contato</a>
+                </div>
+                <div class="md:w-1/2 mt-8 md:mt-0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2d308cd5-739c-4c0c-bd4d-96d5b59dc06d.png"
+                        alt="Sala de fisioterapia moderna com equipamentos ortopédicos como mesas de tratamento, bolas de equilíbrio e faixas terapêuticas, piso claro em madeira laminada, paredes neutras com detalhes em verde-água claro, iluminação natural entra por grandes janelas, uma paciente adulta relaxando durante uma sessão de mobilização suave, ambiente sereno e acolhedor promovendo recuperação e saúde corporal"
+                        class="rounded-lg shadow-lg w-full max-w-md mx-auto"
+                        onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/47c99599-472a-4085-95b7-9bce5def2b4a.png'; this.alt='Erro ao carregar imagem';">
+                </div>
+            </div>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute top-10 left-10 w-20 h-20 rounded-full"
+            style="background: var(--pink-light); opacity: 0.3;"></div>
+        <div class="absolute bottom-10 right-10 w-16 h-16 rounded-full"
+            style="background: var(--aqua-light); opacity: 0.4;"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-12 section-bg">
+        <div class="max-w-6xl mx-auto px-6 text-center fade-in">
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--aqua-light);">Sobre Drª. Samara Carvalho</h3>
+            <p class="text-lg leading-relaxed mb-6" style="color: var(--teal-dark);">Drª. Samara Carvalho é uma
+                fisioterapeuta dedicada com anos de experiência em reabilitação ortopédica e terapias complementares.
+                Sua abordagem é personalizada, focada no alívio da dor, na recuperação funcional e no bem-estar geral do
+                paciente. Usando técnicas modernas e eficazes, ela ajuda você a voltar ao seu melhor.</p>
+            <div class="flex flex-col md:flex-row items-center justify-center">
+                <div class="md:w-1/2 p-4">
+                    <img src="/img/samara.png"
+                        alt="Retrato profissional de Drª. Samara Carvalho, mulher adulta com cabelos escuros, sorriso acolhedor, vestindo uniforme de fisioterapeuta branco com detalhes rosa claro, fundo neutro em consultório com equipamentos médicos sutis, iluminação suave e natural, transmitindo confiança e cuidado profissional"
+                        class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2 p-4 text-left">
+                    <p class="mb-4">Com paixão pela saúde e movimento corporal, Drª. Samara integra terapias manuais e
+                        inovadoras para tratar lesões, dores crônicas e promover qualidade de vida.</p>
+                    <a href="https://wa.me/5519991417668?text=Olá, quero saber mais sobre sua experiência."
+                        class="btn-whatsapp" target="_blank">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-12" style="background-color: var(--grey-light);">
+        <div class="max-w-6xl mx-auto px-6 text-center fade-in">
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--teal-dark);">Nossos Serviços</h3>
+            <p class="text-lg mb-8">Oferecemos uma variedade de tratamentos especializados para atender suas
+                necessidades de saúde.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                <div class="service-card">
+                    <img src="img/2.png" alt="Fisioterapia ortopédica, paciente alongando coluna" class="service-img">
+                    <h3>Fisioterapia Ortopédica</h3>
+                    <p>Tratamento de lesões musculoesqueléticas, fraturas e problemas posturais para recuperação
+                        completa.</p>
+                </div>
+                <div class="service-card">
+                    <img src="img/manual.jpg" alt="Terapia manual, fisioterapeuta manipulando articulação"
+                        class="service-img">
+                    <h3>Terapia Manual</h3>
+                    <p>Técnicas hands-on para reduzir dor, melhorar mobilidade articular e promover relaxamento
+                        muscular.</p>
+                </div>
+                <div class="service-card">
+                    <img src="img/orto.png" alt="Liberação miofacial, paciente com rolos de espuma" class="service-img">
+                    <h3>Liberação Miofacial</h3>
+                    <p>Técnica eficaz para liberar tensões fasciais, aliviar dores musculares e melhorar a circulação.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <img src="img/auric.png" alt="Auriculoterapia, pontos na orelha do paciente" class="service-img">
+                    <h3>Auriculoterapia</h3>
+                    <p>Estimulação de pontos auriculares para equilíbrio energético, redução de estresse e suporte à dor
+                        crônica.</p>
+                </div>
+                <div class="service-card">
+                    <img src="img/pilates.jpg" alt="Aula de Pilates com instrutora e aluno" class="service-img">
+                    <h3>Pilates</h3>
+                    <p>Aulas personalizadas de Pilates focadas em fortalecimento central, flexibilidade e equilíbrio
+                        corporal.</p>
+                </div>
+            </div>
+
+
+            <a href="https://wa.me/5519991417668?text=Olá, quero marcar um serviço específico."
+                class="btn-whatsapp mt-8" target="_blank">Agende Agora</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 section-bg">
+        <div class="max-w-6xl mx-auto px-6 text-center fade-in">
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--aqua-light);">Entre em Contato</h3>
+            <p class="text-lg mb-8" style="color: var(--teal-dark);">Pronto para começar sua jornada rumo ao alívio e
+                bem-estar? Entre em contato via WhatsApp para agendamentos e dúvidas.</p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+                <div class="md:w-1/2">
+                    <img src="/img/cons.png"
+                        alt="Ilustração de contato profissional em consultório de fisioterapia, mostrando ícone de telefone, agenda aberta com datas disponíveis, fundo verde-azulado escuro comtoques rosa claro em detalhes, representando organização, confiança e fácil acesso a consultas"
+                        class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="md:w-1/2 text-left">
+                    <p>Telefone/WhatsApp: (19) 99141-7668<br>Email: samaracarvalhofisio@gmail.com<br>Consulte nossos
+                        horários</p>
+                    <a href="https://wa.me/5519991417668?text=Olá, quero agendar uma consulta."
+                        class="btn-whatsapp mt-4" target="_blank">Agende uma consulta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--teal-dark); color: white;" class="py-4 text-center">
+        <p>&copy; 2025 Samara Carvalho Fisioterapia. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Simple scroll animation for fade-in
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
+</content>
+</create_file>
