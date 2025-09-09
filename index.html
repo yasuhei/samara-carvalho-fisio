@@ -4,7 +4,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samara Carvalho - Fisioterapeuta</title>
+
+    <!-- Title (60 caracteres máx) -->
+    <title>Samara Carvalho - Fisioterapia Ortopédica e Pilates em Campinas</title>
+
+    <!-- Meta Description (até 160 caracteres) -->
+    <meta name="description"
+        content="Fisioterapia em Campinas com Samara Carvalho. Especialista em ortopedia, pilates, liberação miofascial, auriculoterapia e terapia manual.">
+
+    <!-- Keywords (Google ignora, mas pode ajudar em outros buscadores) -->
+    <meta name="keywords"
+        content="fisioterapia, Campinas, pilates, liberação miofascial, auriculoterapia, fisioterapia ortopédica, terapia manual">
+
+    <!-- Autor -->
+    <meta name="author" content="Yasuhei Nakamura">
+
+    <!-- Open Graph (para redes sociais) -->
+    <meta property="og:title" content="Samara Carvalho - Fisioterapia em Campinas">
+    <meta property="og:description"
+        content="Especialista em fisioterapia ortopédica, pilates, liberação miofascial e auriculoterapia. Atendimento em Campinas.">
+    <meta property="og:image" content="/img/samara.png">
+    <meta property="og:url" content="https://samara-carvalho-fisio.vercel.app/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Samara Carvalho - Fisioterapia em Campinas">
+    <meta name="twitter:description"
+        content="Especialista em fisioterapia ortopédica, pilates, liberação miofascial e auriculoterapia.">
+    <meta name="twitter:image" content="/img/samara.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* Custom styles for the palette */
@@ -235,27 +266,67 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
     <section id="contact" class="py-12 section-bg">
         <div class="max-w-6xl mx-auto px-6 text-center fade-in">
-            <h3 class="text-3xl font-bold mb-6" style="color: var(--aqua-light);">Entre em Contato</h3>
-            <p class="text-lg mb-8" style="color: var(--teal-dark);">Pronto para começar sua jornada rumo ao alívio e
-                bem-estar? Entre em contato via WhatsApp para agendamentos e dúvidas.</p>
-            <div class="flex flex-col md:flex-row items-center justify-center gap-6">
-                <div class="md:w-1/2">
-                    <img src="/img/cons.png"
-                        alt="Ilustração de contato profissional em consultório de fisioterapia, mostrando ícone de telefone, agenda aberta com datas disponíveis, fundo verde-azulado escuro comtoques rosa claro em detalhes, representando organização, confiança e fácil acesso a consultas"
-                        class="rounded-lg shadow-md w-full">
+
+            <h3 class="text-3xl font-bold mb-6" style="color: var(--aqua-light);">
+                Entre em Contato
+            </h3>
+            <p class="text-lg mb-8" style="color: var(--teal-dark);">
+                Pronto para começar sua jornada rumo ao alívio e bem-estar?
+                Entre em contato via WhatsApp para agendamentos e dúvidas.
+            </p>
+
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-10">
+
+
+
+                <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-10 text-center">
+                    <!-- Telefone -->
+                    <a href="https://wa.me/5519991417668" target="_blank" rel="noopener noreferrer"
+                        class="block p-6 rounded-xl bg-gray-50 shadow-lg hover:shadow-xl hover:scale-105 transition">
+                        <div class="text-accent mb-4">
+                            <i class="fa-brands fa-whatsapp fa-2x" style="color: var(--aqua-light);"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">WhatsApp</h4>
+                        <p class="text-gray-600">+55 (19) 99141-7668</p>
+                    </a>
+
+                    <!-- E-mail -->
+                    <a href="mailto:samaracarvalhofisio@gmail.com"
+                        class="block p-6 rounded-xl bg-gray-50 shadow-lg hover:shadow-xl hover:scale-105 transition">
+                        <div class="text-accent mb-4">
+                            <i class="fa-solid fa-envelope fa-2x" style="color: var(--aqua-light);"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">E-mail</h4>
+                        <p class="text-gray-600">samaracarvalhofisio@gmail.com</p>
+                    </a>
+
+                    <!-- Endereço -->
+                    <div class="p-6 rounded-xl bg-gray-50 shadow-lg hover:shadow-xl transition">
+                        <div class="text-accent mb-4">
+                            <i class="fa-solid fa-location-dot fa-2x" style="color: var(--aqua-light);"></i>
+                        </div>
+                        <h4 class="font-bold text-lg text-gray-800 mb-2">Endereço</h4>
+                        <p class="text-gray-600">R. Roberto Símonsen, 276<br>Jardim Bela Vista<br>Campinas - SP,
+                            13076-416</p>
+                    </div>
                 </div>
-                <div class="md:w-1/2 text-left">
-                    <p>Telefone/WhatsApp: (19) 99141-7668<br>Email: samaracarvalhofisio@gmail.com<br>Consulte nossos
-                        horários</p>
-                    <a href="https://wa.me/5519991417668?text=Olá, quero agendar uma consulta."
-                        class="btn-whatsapp mt-4" target="_blank">Agende uma consulta</a>
-                </div>
+
             </div>
+
+            <!-- Google Maps -->
+            <div class="w-full h-96 rounded-lg overflow-hidden shadow-md">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.141360745008!2d-47.0716224!3d-22.866682899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c6bc26f3b23f%3A0x83e6a2d83f11c38e!2sR.%20Roberto%20S%C3%ADmonsen%2C%20276%20-%20Jardim%20Bela%20Vista%2C%20Campinas%20-%20SP%2C%2013076-416!5e0!3m2!1spt-BR!2sbr!4v1694700000000!5m2!1spt-BR!2sbr"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
         </div>
     </section>
+
 
     <!-- Footer -->
     <footer style="background-color: var(--teal-dark); color: white;" class="py-4 text-center">
